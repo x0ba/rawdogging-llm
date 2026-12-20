@@ -1,0 +1,6 @@
+data/
+.raycast/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*-checkpoint.ipynb
+.direnv/
