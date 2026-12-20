@@ -4,3 +4,4 @@ data/
 **/.ipynb_checkpoints/
 *-checkpoint.ipynb
 .direnv/
+.DS_Store
