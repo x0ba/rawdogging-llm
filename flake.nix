@@ -34,6 +34,7 @@
             ipython
             ipykernel
             jupyterlab
+            nbconvert
             pytest
           ]
         );
@@ -50,6 +51,18 @@
               (pythonFor pkgs)
               pkgs.ruff
               pkgs.nbstripout
+
+              # PDF export with nbconvert and XeLaTeX
+              pkgs.pandoc
+              (pkgs.texliveSmall.withPackages (tex: with tex; [
+                adjustbox
+                enumitem
+                pdfcol
+                rsfs
+                soul
+                tcolorbox
+                titling
+              ]))
             ];
             PYTHONNOUSERSITE = "1";
           };
