@@ -53,4 +53,16 @@ I gave the model one word (in bold) and let it write the rest.
 > I can actually think the scaret of
 
 Spelling is mostly fine, and it looks like it's getting the short choppy vibe of
-Discord messages pretty on-point.
+Discord messages pretty on-point. It does have some problems with English
+coherency and grammar, though, but that's to be expected with an 11M parameter
+model trained on 2.97M tokens of data.
+
+## What's Next?
+
+- Implement byte-pair encoding tokenization
+- To improve coherency, perhaps train on a more high-quality dataset such as
+TinyStories and fine-tune on my Discord dataset instead.
+- Experiment with things like RoPE for positional encoding, GELU in the
+feed-forward network, and messing around with hyperparameters to see how that
+affects the model.
+- KV caching to improve model efficency.
