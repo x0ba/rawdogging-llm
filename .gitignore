@@ -1,7 +1,38 @@
+# Private message data and model weights
 data/
-.raycast/
+chat.db
+chat.db-*
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Jupyter checkpoints and notebook exports
 .ipynb_checkpoints/
-**/.ipynb_checkpoints/
 *-checkpoint.ipynb
+/chungus.pdf
+/chungus.html
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local configuration and Nix build outputs
+.env
+.env.*
+!.env.example
 .direnv/
+/result
+/result-*
+
+# Editor and macOS files
+.vscode/
+.raycast/
 .DS_Store
